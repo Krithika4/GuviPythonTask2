@@ -1,0 +1,11 @@
+#Even and Odd List
+l=[10,501,22,37,100,999,87,351]
+even=[]
+odd=[]
+for i in l:
+    if i%2==0:
+        even.append(i)
+    else:
+        odd.append(i)
+print("Even number List",even)
+print("Odd number List",odd)
